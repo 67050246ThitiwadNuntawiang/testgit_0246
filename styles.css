@@ -1,0 +1,25 @@
+body {
+background-color: aliceblue;
+}
+
+.card-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: #003366;
+
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 50%;       /* กำหนดความกว้าง 50% ของพื้นที่ */
+  height: auto;     /* ให้ความสูงปรับตามอัตโนมัติเพื่อรักษาสัดส่วน */
+}
+h1 {
+  color: deepskyblue; /* สีฟ้าสดใส */
+}
+h2 {
+  color: rgb(224, 16, 214); /* สีฟ้าสดใส */
+}
